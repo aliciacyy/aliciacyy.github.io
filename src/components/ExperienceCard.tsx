@@ -13,7 +13,7 @@ const ExperienceCard = (props: {
       <div className="flex border-b-2 border-neutral-200">
         <div className="px-4 py-4">
           <Image
-            src={`/portfolio/${img}.jpg`}
+            src={`/${img}.jpg`}
             alt="Neurowyzr"
             className="rounded-md"
             width={50}

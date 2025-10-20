@@ -24,7 +24,7 @@ export default function Home() {
         <div className="backdrop-blur bg-white/10 border border-white/20 rounded-3xl p-4 h-full w-full flex flex-col items-center justify-center">
           <div className="flex justify-center">
             <Image
-              src="/portfolio/avatar.jpg"
+              src="/avatar.jpg"
               alt="Avatar"
               className="rounded-full"
               width={150}
@@ -45,7 +45,7 @@ export default function Home() {
           <div className="flex justify-center gap-4 mt-2 md:mt-4">
             <a href="https://github.com/aliciacyy" target="_blank">
               <Image
-                src="/portfolio/github.png"
+                src="/github.png"
                 alt="Github"
                 className="cursor-pointer"
                 width={24}
@@ -58,7 +58,7 @@ export default function Home() {
               target="_blank"
             >
               <Image
-                src="/portfolio/linkedin.png"
+                src="/linkedin.png"
                 alt="LinkedIn"
                 className="cursor-pointer"
                 width={24}
@@ -147,7 +147,7 @@ export default function Home() {
           <div className="flex">
             <div className="px-4 py-4">
               <Image
-                src={`/portfolio/ntu.jpg`}
+                src={`/ntu.jpg`}
                 alt="NTU"
                 className="rounded-md"
                 width={50}
@@ -218,13 +218,13 @@ export default function Home() {
         <div className="md:grid md:grid-cols-3 md:gap-4">
           <Project
             title="TwoWordy"
-            imgPath="/portfolio/twowordy.png"
+            imgPath="/twowordy.png"
             link="https://twowordy.com/"
             description="A mobile-responsive web game where players can play with each other online in real-time to guess their opponents' words."
           />
           <Project
             title="AGO"
-            imgPath="/portfolio/ago.png"
+            imgPath="/ago.png"
             link="https://aliciacyy.github.io/games-cafe"
             description="A simple mobile-responsive website designed for an imaginary games cafe company."
           />
